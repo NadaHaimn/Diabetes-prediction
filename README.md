@@ -10,3 +10,14 @@ This repository contains a project focused on predicting diabetes outcomes using
 - Model Training and Evaluation: Trains a Logistic Regression model on the preprocessed data and evaluates its performance using metrics such as accuracy score, classification report, and confusion matrix.
 
 Feel free to explore the Jupyter Notebook to see the full data cleaning process, visualizations, and model evaluation details. Contributions and feedback are welcome!
+
+## Run the Streamlit app
+
+Install the app dependencies and launch it from the repository directory:
+
+```bash
+pip install -r requirements.txt
+streamlit run app.py
+```
+
+The app reads `diabetes.csv` from the same directory and trains the logistic regression model when it starts.
