@@ -1,5 +1,10 @@
 # Diabetes-prediction
 
+[![Live Streamlit Demo](https://img.shields.io/badge/🚀_Live_Demo-Streamlit_App-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://diabetes-prediction-ij2qs6ngm98slppvqgxc2j.streamlit.app/)
+
+> **Try it live:** https://diabetes-prediction-ij2qs6ngm98slppvqgxc2j.streamlit.app/
+
+
 Diabetes Prediction using Logistic Regression
 
 This repository contains a project focused on predicting diabetes outcomes using Logistic Regression. The notebook includes:
